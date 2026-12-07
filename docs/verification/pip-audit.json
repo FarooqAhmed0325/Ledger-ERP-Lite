@@ -1,0 +1,85 @@
+{
+  "dependencies": [
+    {
+      "name": "django",
+      "version": "5.2.18",
+      "vulns": []
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "vulns": []
+    },
+    {
+      "name": "django-otp",
+      "version": "1.7.3",
+      "vulns": []
+    },
+    {
+      "name": "cryptography",
+      "version": "50.0.2",
+      "vulns": []
+    },
+    {
+      "name": "argon2-cffi",
+      "version": "25.1.0",
+      "vulns": []
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "vulns": []
+    },
+    {
+      "name": "reportlab",
+      "version": "5.0.1",
+      "vulns": []
+    },
+    {
+      "name": "gunicorn",
+      "version": "26.2.0",
+      "vulns": []
+    },
+    {
+      "name": "asgiref",
+      "version": "3.12.1",
+      "vulns": []
+    },
+    {
+      "name": "sqlparse",
+      "version": "0.6.0",
+      "vulns": []
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "vulns": []
+    },
+    {
+      "name": "argon2-cffi-bindings",
+      "version": "26.1.0",
+      "vulns": []
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "vulns": []
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0",
+      "vulns": []
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "vulns": []
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.2",
+      "vulns": []
+    }
+  ],
+  "fixes": []
+}

@@ -1,0 +1,14 @@
+**/node_modules
+**/.next
+.venv
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/*.sqlite3*
+**/.env*
+storage
+.git
+upload
+**/test-results
+**/*.log
+docs/archive

@@ -1,0 +1,221 @@
+{
+  "screens": 43,
+  "stored_xss_escaped": true,
+  "results": [
+    {
+      "url": "/",
+      "view": "dashboard",
+      "bytes": 6134
+    },
+    {
+      "url": "/sales/",
+      "view": "document_list",
+      "bytes": 2161
+    },
+    {
+      "url": "/purchases/",
+      "view": "document_list",
+      "bytes": 2197
+    },
+    {
+      "url": "/inventory/",
+      "view": "inventory",
+      "bytes": 3586
+    },
+    {
+      "url": "/masters/products/",
+      "view": "master_list",
+      "bytes": 4343
+    },
+    {
+      "url": "/masters/customers/",
+      "view": "master_list",
+      "bytes": 2902
+    },
+    {
+      "url": "/masters/suppliers/",
+      "view": "master_list",
+      "bytes": 1762
+    },
+    {
+      "url": "/masters/branches/",
+      "view": "master_list",
+      "bytes": 888
+    },
+    {
+      "url": "/masters/warehouses/",
+      "view": "master_list",
+      "bytes": 958
+    },
+    {
+      "url": "/masters/accounts/",
+      "view": "master_list",
+      "bytes": 3614
+    },
+    {
+      "url": "/masters/taxes/",
+      "view": "master_list",
+      "bytes": 742
+    },
+    {
+      "url": "/masters/periods/",
+      "view": "master_list",
+      "bytes": 1113
+    },
+    {
+      "url": "/accounting/",
+      "view": "accounting",
+      "bytes": 7194
+    },
+    {
+      "url": "/reports/",
+      "view": "reports",
+      "bytes": 2310
+    },
+    {
+      "url": "/reports/trial/",
+      "view": "report_detail",
+      "bytes": 2182
+    },
+    {
+      "url": "/reports/pl/",
+      "view": "report_detail",
+      "bytes": 1099
+    },
+    {
+      "url": "/reports/balance/",
+      "view": "report_detail",
+      "bytes": 1305
+    },
+    {
+      "url": "/reports/ledger/",
+      "view": "report_detail",
+      "bytes": 5500
+    },
+    {
+      "url": "/reports/sales/",
+      "view": "report_detail",
+      "bytes": 4265
+    },
+    {
+      "url": "/reports/purchases/",
+      "view": "report_detail",
+      "bytes": 970
+    },
+    {
+      "url": "/reports/receivables/",
+      "view": "report_detail",
+      "bytes": 2309
+    },
+    {
+      "url": "/reports/payables/",
+      "view": "report_detail",
+      "bytes": 1088
+    },
+    {
+      "url": "/reports/stock/",
+      "view": "report_detail",
+      "bytes": 3821
+    },
+    {
+      "url": "/reports/movements/",
+      "view": "report_detail",
+      "bytes": 7326
+    },
+    {
+      "url": "/reports/expenses/",
+      "view": "report_detail",
+      "bytes": 1209
+    },
+    {
+      "url": "/reports/tax/",
+      "view": "report_detail",
+      "bytes": 1015
+    },
+    {
+      "url": "/approvals/",
+      "view": "approvals",
+      "bytes": 612
+    },
+    {
+      "url": "/team/",
+      "view": "team",
+      "bytes": 376
+    },
+    {
+      "url": "/team/new/",
+      "view": "form",
+      "bytes": 3594
+    },
+    {
+      "url": "/audit/",
+      "view": "audit",
+      "bytes": 6549
+    },
+    {
+      "url": "/settings/",
+      "view": "settings",
+      "bytes": 2765
+    },
+    {
+      "url": "/security/",
+      "view": "security",
+      "bytes": 1239
+    },
+    {
+      "url": "/notifications/",
+      "view": "notifications",
+      "bytes": 5056
+    },
+    {
+      "url": "/help/",
+      "view": "help",
+      "bytes": 1175
+    },
+    {
+      "url": "/search/?q=PT-",
+      "view": "search",
+      "bytes": 2022
+    },
+    {
+      "url": "/documents/new/quote/",
+      "view": "document_editor",
+      "bytes": 6169
+    },
+    {
+      "url": "/documents/new/quick_sale/",
+      "view": "document_editor",
+      "bytes": 6497
+    },
+    {
+      "url": "/documents/new/journal/",
+      "view": "document_editor",
+      "bytes": 5718
+    },
+    {
+      "url": "/documents/new/opening_stock/",
+      "view": "document_editor",
+      "bytes": 6435
+    },
+    {
+      "url": "/accounting/reconcile/",
+      "view": "reconcile",
+      "bytes": 1612
+    },
+    {
+      "url": "/imports/products/",
+      "view": "import",
+      "bytes": 612
+    },
+    {
+      "url": "/documents/127/",
+      "view": "document_detail",
+      "bytes": 3078
+    },
+    {
+      "url": "/documents/127/print/",
+      "view": "print",
+      "bytes": 822
+    }
+  ]
+}

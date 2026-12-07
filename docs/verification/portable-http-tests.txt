@@ -1,0 +1,74 @@
+Demo ready: PakTrade Demo and Crescent Demo. Choose a workspace from the top bar.
+25 products, 10 customers, 5 suppliers, two warehouses, and linked purchase/sale/payment/return transactions.
+PASS Next.js page returns 200
+PASS CSP nonce is present
+PASS Next.js script nonce matches CSP
+PASS Browser JS asset 2i1j7i8e99xpp.js
+PASS Browser JS asset 2khxl0v1q4i6n.js
+PASS Browser JS asset turbopack-3-ry682tkyiqk.js
+PASS Browser JS asset 27xc5-x_hkfi0.js
+PASS Browser JS asset 2dgy3lzojm56p.js
+PASS Browser JS asset 0wnz1eflmayac.js
+PASS Browser JS asset 0cz1d0mv5g_q7.js
+PASS Browser JS asset 2evgu094glu3w.js
+PASS JSON login form and CSRF token
+PASS Same-origin sign in through Next.js
+PASS Authenticated dashboard
+PASS Session cookie is HTTP-only
+PASS Live route /
+PASS Live route /sales/
+PASS Live route /purchases/
+PASS Live route /inventory/
+PASS Live route /masters/products/
+PASS Live route /masters/customers/
+PASS Live route /masters/suppliers/
+PASS Live route /masters/branches/
+PASS Live route /masters/warehouses/
+PASS Live route /masters/accounts/
+PASS Live route /masters/taxes/
+PASS Live route /masters/periods/
+PASS Live route /accounting/
+PASS Live route /reports/
+PASS Live route /reports/trial/
+PASS Live route /reports/pl/
+PASS Live route /reports/balance/
+PASS Live route /reports/ledger/
+PASS Live route /reports/sales/
+PASS Live route /reports/purchases/
+PASS Live route /reports/receivables/
+PASS Live route /reports/payables/
+PASS Live route /reports/stock/
+PASS Live route /reports/movements/
+PASS Live route /reports/expenses/
+PASS Live route /reports/tax/
+PASS Live route /approvals/
+PASS Live route /team/
+PASS Live route /team/new/
+PASS Live route /audit/
+PASS Live route /settings/
+PASS Live route /security/
+PASS Live route /notifications/
+PASS Live route /help/
+PASS Live route /search/?q=PT-
+PASS Live route /documents/new/quote/
+PASS Live route /documents/new/quick_sale/
+PASS Live route /documents/new/journal/
+PASS Live route /documents/new/opening_stock/
+PASS Live route /accounting/reconcile/
+PASS Live route /imports/products/
+PASS Missing CSRF rejected
+PASS Untrusted origin rejected
+PASS PDF export
+PASS CSV export
+PASS Create quotation draft through Next.js
+PASS Quotation calculation is correct
+PASS Post quotation
+PASS Posted status persists
+PASS Unsafe HTML upload rejected
+PASS Private PDF attachment uploaded
+PASS Authorized attachment download
+PASS Cross-company document inaccessible through Next.js
+PASS Logout
+PASS Logged-out records require authentication
+PASS 127.0.0.1 origin also signs in
+ALL 71 HTTP CHECKS PASSED
