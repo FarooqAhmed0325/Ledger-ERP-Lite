@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: ledger-erp-lite-public-demo-farooq
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./deploy/Dockerfile.render-demo
+    dockerContext: .
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: config.settings.demo
+      - key: DB_ENGINE
+        value: sqlite
+      - key: SQLITE_PATH
+        value: /tmp/ledger-erp-demo.sqlite3
+      - key: SECRET_KEY
+        generateValue: true
+      - key: INTERNAL_PROXY_TOKEN
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "true"
+      - key: DEMO_LOGIN_EMAIL
+        value: demo@ledger-erp.invalid
+      - key: DEMO_LOGIN_PASSWORD
+        value: LedgerDemo-ReadOnly-2026!
+      - key: BACKEND_URL
+        value: http://127.0.0.1:8000
+      - key: NODE_OPTIONS
+        value: --max-old-space-size=192
